@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/Banseok212/Banseok212/main/assets/amor-fati-still.webp">
+    <img src="assets/amor-fati.webp" width="100%" alt="Pixel art: under a starry night sky turning to dawn, a small figure holds a lantern on a hill dotted with flowers and faces the sunrise.">
+  </picture>
+</p>
+
 <h1 align="center">Hi, I'm Banseok Lee 🧬</h1>
 <p align="center"><b>Bioinformatics Team Lead @ Accugene</b> · Microbiome · Pathogen genomics · Machine learning</p>
 <p align="center"><i>From sequence to clinical insight</i></p>
